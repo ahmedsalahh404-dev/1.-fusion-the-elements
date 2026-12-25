@@ -1,3 +1,4 @@
+
 body {
   background: linear-gradient(135deg, #282c75, #9b59b6);
   font-family: Arial;
@@ -172,4 +173,14 @@ h1 {
     ) scale(1.5);
     opacity: 0;
   }
+}
+#achievements {
+  background: #222;
+  color: gold;
+  padding: 15px;
+  margin: 20px auto;
+  border: 2px solid gold;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 400px;
 }
