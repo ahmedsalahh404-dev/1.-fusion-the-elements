@@ -1,3 +1,4 @@
+
 const elements = [
   { name: "Fire", emoji: "🔥" },
   { name: "Water", emoji: "💧" },
@@ -120,6 +121,15 @@ function fuse() {
 
     if (!discovered.some(el => el.name === discovery.name)) {
       discovered.push(discovery);
+      if (discovered.length === 1) {
+  alert("🥉 FIRST DISCOVERY! Achievement Unlocked!");
+        if (discovered.length === 10) {
+  alert("🥈 DISCOVERY MASTER! 10 Discoveries!");
+          if (discovered.length === 20) {
+  alert("🥇 ELEMENT LEGEND! 20 Discoveries!");
+}
+}
+}
       updateLevel();
       showElements();
     }
