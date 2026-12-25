@@ -122,10 +122,13 @@ function fuse() {
     if (!discovered.some(el => el.name === discovery.name)) {
       discovered.push(discovery);
       if (discovered.length === 1) {
+        document.getElementById("ach1").textContent = "🏆 🥉 FIRST DISCOVERY";
+        
   alert("🥉 FIRST DISCOVERY! Achievement Unlocked!");
-        if (discovered.length === 10) {
+        if (discovered.length === 10) 
+        document.getElementById("ach2").textContent = "🏆 🥈 DISCOVERY MASTER";{
   alert("🥈 DISCOVERY MASTER! 10 Discoveries!");
-          if (discovered.length === 20) {
+       if (discovered.length === 20) {
   alert("🥇 ELEMENT LEGEND! 20 Discoveries!");
 }
 }
